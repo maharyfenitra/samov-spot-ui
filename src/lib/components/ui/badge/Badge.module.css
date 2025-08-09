@@ -1,0 +1,127 @@
+.badge {
+  --color-primary: #3aa0f3; /* Bleu AI par défaut */
+  --color-bg: rgba(58, 160, 243, 0.1);
+  --hover-intensity: 0.8;
+  display: inline-flex;
+  align-items: center;
+  font-family: 'Courier New', monospace;
+  font-size: 0.75rem;
+  font-weight: bold;
+  padding: 0.35rem 0.75rem;
+  border-radius: 9999px;
+  background: var(--color-bg);
+  color: var(--color-primary);
+  border: 1px solid var(--color-primary);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  will-change: transform, box-shadow;
+}
+
+/* Effets hover de base */
+.badge:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Thèmes */
+.ai {
+  /* Valeurs par défaut */
+  --hover-intensity: 0.9;
+}
+
+.crypto {
+  --color-primary: #6ee7b7;
+  --color-bg: rgba(110, 231, 183, 0.1);
+  --hover-intensity: 0.85;
+}
+
+.success {
+  --color-primary: #10b981;
+  --color-bg: rgba(16, 185, 129, 0.1);
+}
+
+.warning {
+  --color-primary: #f59e0b;
+  --color-bg: rgba(245, 158, 11, 0.1);
+}
+
+.error {
+  --color-primary: #ef4444;
+  --color-bg: rgba(239, 68, 68, 0.1);
+}
+
+/* Tailles */
+.sm {
+  font-size: 0.65rem;
+  padding: 0.2rem 0.5rem;
+}
+
+.lg {
+  font-size: 0.85rem;
+  padding: 0.5rem 1rem;
+}
+
+/* Variantes - Hover spécifiques */
+.outline {
+  background: transparent;
+}
+
+.outline:hover {
+  background: var(--color-bg);
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--color-primary) 20%, transparent);
+}
+
+.solid {
+  background: var(--color-primary);
+  color: white;
+  border-color: transparent;
+}
+
+.solid:hover {
+  background: color-mix(in srgb, var(--color-primary), black 15%);
+  box-shadow: 0 3px 10px color-mix(in srgb, var(--color-primary) 30%, transparent);
+  transform: translateY(-1.5px);
+}
+
+/* Effets interactifs */
+.clickable {
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.clickable:hover::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.1);
+  mix-blend-mode: overlay;
+}
+
+.clickable:active {
+  transform: translateY(0);
+  transition-duration: 0.1s;
+}
+
+/* Icône */
+.icon {
+  margin-right: 0.35rem;
+  display: flex;
+  transition: transform 0.2s ease;
+}
+
+.badge:hover .icon {
+  transform: scale(1.1);
+}
+
+/* Animation spéciale pour crypto */
+.crypto:hover .icon {
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+}

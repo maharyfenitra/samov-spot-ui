@@ -1,0 +1,115 @@
+/* Popup.module.css */
+.popupOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(5px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+}
+
+.popupOverlay.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.popupContainer {
+  background: linear-gradient(135deg, rgba(26, 26, 46, 0.95) 0%, rgba(22, 33, 62, 0.95) 100%);
+  border-radius: 12px;
+  border: 1px solid rgba(71, 85, 105, 0.7);
+  box-shadow: 0 10px 50px rgba(0, 0, 0, 0.3);
+  width: 90%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
+  transform: translateY(20px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+.popupOverlay.open .popupContainer {
+  transform: translateY(0);
+}
+
+.popupHeader {
+  padding: 1.5rem;
+  border-bottom: 1px solid rgba(71, 85, 105, 0.5);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.popupTitle {
+  margin: 0;
+  font-size: 1.5rem;
+  background: linear-gradient(to right, #3b82f6, #6366f1);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.popupCloseButton {
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  border-radius: 6px;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #ef4444;
+  transition: all 0.2s ease;
+}
+
+.popupCloseButton:hover {
+  background: rgba(239, 68, 68, 0.2);
+}
+
+.popupContent {
+  padding: 1.5rem;
+}
+
+.popupFooter {
+  padding: 1rem 1.5rem;
+  border-top: 1px solid rgba(71, 85, 105, 0.5);
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+
+/* Variantes thématiques */
+.popupTrading .popupTitle {
+  background: linear-gradient(to right, #3b82f6, #6366f1);
+}
+
+.popupCrypto .popupTitle {
+  background: linear-gradient(to right, #f59e0b, #f97316);
+}
+
+.popupAi .popupTitle {
+  background: linear-gradient(to right, #10b981, #14b8a6);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .popupContainer {
+    width: 95%;
+  }
+  
+  .popupHeader {
+    padding: 1rem;
+  }
+  
+  .popupContent {
+    padding: 1rem;
+  }
+}

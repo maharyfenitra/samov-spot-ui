@@ -1,0 +1,88 @@
+/* Box.module.css */
+.box {
+  background: rgba(30, 41, 59, 0.5);
+  border-radius: 8px;
+  border: 1px solid rgba(71, 85, 105, 0.5);
+  backdrop-filter: blur(8px);
+  transition: all 0.3s ease;
+  position: relative;
+  
+  margin-bottom: 1.5rem;
+}
+
+/* Variantes */
+.box.trading {
+  border-top: 3px solid #3b82f6;
+}
+
+.box.crypto {
+  border-top: 3px solid #f59e0b;
+}
+
+.box.ai {
+  border-top: 3px solid #10b981;
+}
+
+/* Effets de hover */
+.box:hover {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+/* Padding */
+.box-padding-sm {
+  padding: 0.5rem 0.75rem;
+}
+
+.box-padding-md {
+  padding: 1rem 1.5rem;
+}
+
+.box-padding-lg {
+  padding: 1.5rem 2rem;
+}
+
+/* Header */
+.box-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(71, 85, 105, 0.3);
+}
+
+.box-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0;
+  color: #e2e8f0;
+  display: flex;
+  align-items: center;
+}
+
+.box-icon {
+  color: #60a5fa;
+  margin-right: 0.5rem;
+}
+
+/* Contenu */
+.box-content {
+  position: relative;
+  z-index: 10;
+}
+
+/* Background */
+.box-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: 
+    linear-gradient(rgba(71, 85, 105, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(71, 85, 105, 0.1) 1px, transparent 1px);
+  background-size: 20px 20px;
+  z-index: -1;
+  opacity: 0.5;
+}

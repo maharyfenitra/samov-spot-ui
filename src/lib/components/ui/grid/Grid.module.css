@@ -1,0 +1,56 @@
+.grid-container {
+  --grid-columns: 12;
+  display: grid;
+  grid-template-columns: repeat(var(--grid-columns), minmax(0, 1fr));
+  gap: 1rem;
+  width: 100%;
+  
+}
+
+/* Thèmes */
+.grid-ai {
+  --color-accent: #3aa0f3;
+  --color-bg: rgba(58, 160, 243, 0.05);
+}
+
+.grid-crypto {
+  --color-accent: #6ee7b7;
+  --color-bg: rgba(110, 231, 183, 0.05);
+}
+
+.grid-item {
+  /*background: var(--color-bg);*/
+  /*border: 1px solid rgba(255, 255, 255, 0.1);*/
+  /*border-radius: 8px;*/
+  /*padding: 1rem;*/
+  transition: all 0.3s ease;
+}
+
+/* Responsive - Mobile First */
+.grid-item {
+  grid-column: span var(--grid-columns);
+}
+
+@media (min-width: 480px) {
+  .grid-item {
+    grid-column: span var(--sm-span, var(--grid-columns));
+  }
+}
+
+@media (min-width: 768px) {
+  .grid-item {
+    grid-column: span var(--md-span, var(--sm-span));
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid-item {
+    grid-column: span var(--lg-span, var(--md-span));
+  }
+}
+
+@media (min-width: 1280px) {
+  .grid-item {
+    grid-column: span var(--xl-span, var(--lg-span));
+  }
+}

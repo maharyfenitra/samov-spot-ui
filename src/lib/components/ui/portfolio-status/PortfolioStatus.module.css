@@ -1,0 +1,97 @@
+.portfolioContainer {
+  --color-primary: #3aa0f3; /* AI Blue par défaut */
+  --color-positive: #10b981;
+  --color-negative: #ef4444;
+  --color-bg: #0f172a;
+  font-family: 'Inter', sans-serif;
+  background: var(--color-bg);
+  border-radius: 8px;
+  padding: 1.5rem;
+  border: 1px solid rgba(71, 85, 105, 0.5);
+}
+
+/* Header */
+.portfolioHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(71, 85, 105, 0.5);
+}
+
+.portfolioTitle {
+  color: var(--color-primary);
+  font-weight: 600;
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.portfolioTime {
+  color: #94a3b8;
+  font-size: 0.85rem;
+}
+
+/* Grid Layout */
+.portfolioGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.25rem;
+}
+
+/* Card Styles */
+.metricCard {
+  background: rgba(30, 41, 59, 0.5);
+  border-radius: 6px;
+  padding: 1rem;
+  transition: all 0.3s ease;
+}
+
+.metricCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.metricLabel {
+  color: #94a3b8;
+  font-size: 0.8rem;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.metricValue {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.positive {
+  color: var(--color-positive);
+}
+
+.negative {
+  color: var(--color-negative);
+}
+
+.neutral {
+  color: #e2e8f0;
+}
+
+/* Status Indicator */
+.statusIndicator {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 0.5rem;
+}
+
+.statusUpdate {
+  background: var(--color-primary);
+}
+
+/* Thème Crypto */
+.cryptoTheme {
+  --color-primary: #6ee7b7;
+}

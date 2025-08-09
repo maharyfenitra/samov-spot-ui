@@ -1,0 +1,60 @@
+.accordion {
+  --color-accent: #3aa0f3; /* Bleu AI par défaut */
+  --color-bg: rgba(58, 160, 243, 0.05);
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Thème Crypto */
+.crypto {
+  --color-accent: #6ee7b7;
+  --color-bg: rgba(110, 231, 183, 0.05);
+}
+
+.header {
+  background: var(--color-bg);
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.header:hover {
+  background: rgba(58, 160, 243, 0.1);
+}
+
+.title {
+  font-family: 'Courier New', monospace;
+  font-weight: bold;
+  color: var(--color-accent);
+  margin: 0;
+}
+
+.icon {
+  transition: transform 0.3s ease;
+  color: var(--color-accent);
+}
+
+.icon.open {
+  transform: rotate(180deg);
+}
+
+.content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+  background: rgba(0, 0, 0, 0.05);
+}
+
+.contentInner {
+  padding: 0 1.5rem;
+}
+
+.content.open {
+  max-height: 1000px; /* Valeur suffisamment grande */
+  padding: 1rem 0;
+}

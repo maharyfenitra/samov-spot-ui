@@ -1,0 +1,100 @@
+.terminal {
+  --color-primary: #3aa0f3; /* AI Blue par défaut */
+  --color-text: #e2e8f0;
+  --color-bg: #0f172a;
+  --color-accent: rgba(58, 160, 243, 0.2);
+  font-family: 'Courier New', monospace;
+  background: var(--color-bg);
+  border-radius: 8px;
+  padding: 1rem;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Header */
+.terminalHeader {
+  display: flex;
+  align-items: center;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--color-accent);
+  margin-bottom: 1rem;
+}
+
+.terminalTitle {
+  color: var(--color-primary);
+  font-weight: bold;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.terminalControls {
+  display: flex;
+  gap: 0.5rem;
+  margin-left: auto;
+}
+
+.controlBtn {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #4b5563;
+  cursor: pointer;
+}
+
+.controlBtn.close { background: #ef4444; }
+.controlBtn.minimize { background: #f59e0b; }
+.controlBtn.expand { background: #10b981; }
+
+/* Content */
+.terminalContent {
+  height: calc(100% - 50px);
+  overflow-y: auto;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+/* Log Lines */
+.logLine {
+  margin: 0;
+  padding: 0.15rem 0;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.logLine:last-child {
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+/* Types de logs */
+.logInfo { color: var(--color-text); }
+.logSuccess { color: #10b981; }
+.logWarning { color: #f59e0b; }
+.logError { color: #ef4444; }
+.logCommand { color: var(--color-primary); }
+
+/* Thèmes */
+.cryptoTheme {
+  --color-primary: #6ee7b7;
+  --color-accent: rgba(110, 231, 183, 0.2);
+}
+
+/* Scrollbar personnalisée */
+.terminalContent::-webkit-scrollbar {
+  width: 8px;
+}
+
+.terminalContent::-webkit-scrollbar-track {
+  background: rgba(30, 41, 59, 0.5);
+}
+
+.terminalContent::-webkit-scrollbar-thumb {
+  background: var(--color-primary);
+  border-radius: 4px;
+}

@@ -1,0 +1,121 @@
+/* BottomNav.module.css */
+.bottomNavGlobal {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(15, 23, 42, 0.97);
+  backdrop-filter: blur(15px);
+  border-top: 1px solid rgba(71, 85, 105, 0.7);
+  padding: 0.6rem 0;
+  z-index: 90;
+  display: flex;
+  justify-content: center;
+  box-shadow: 0 -5px 25px rgba(0, 0, 0, 0.3);
+}
+
+.bottomNavContainer {
+  display: flex;
+  justify-content: space-between;
+  max-width: 800px;
+  width: 100%;
+  padding: 0 1rem;
+}
+
+.bottomNavItemGlobal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  color: #94a3b8;
+  text-decoration: none;
+  font-size: 0.75rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: 8px;
+  position: relative;
+  min-width: 70px;
+}
+
+.bottomNavItemGlobal:hover {
+  color: #e2e8f0;
+  background: rgba(59, 130, 246, 0.2);
+  transform: translateY(-3px);
+}
+
+.bottomNavItemActiveGlobal {
+  color: #3b82f6;
+}
+
+.bottomNavIconGlobal {
+  font-size: 1.4rem;
+  margin-bottom: 0.3rem;
+  transition: transform 0.3s ease;
+}
+
+.bottomNavItemGlobal:hover .bottomNavIconGlobal {
+  transform: scale(1.1);
+}
+
+.bottomNavLabelGlobal {
+  font-size: 0.7rem;
+  font-weight: 500;
+  margin-top: 0.2rem;
+  letter-spacing: 0.5px;
+}
+
+.bottomNavGlowGlobal {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, 
+    #3b82f6 0%, 
+    #6366f1 50%, 
+    #10b981 100%);
+  opacity: 0.5;
+}
+
+.bottomNavItemActiveGlobal::after {
+  content: '';
+  position: absolute;
+  top: -3px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 24px;
+  height: 3px;
+  background: #3b82f6;
+  border-radius: 0 0 3px 3px;
+  box-shadow: 0 0 10px rgba(59, 130, 246, 0.7);
+}
+
+/* Animation pour l'item actif */
+@keyframes pulseGlow {
+  0% { opacity: 0.6; }
+  50% { opacity: 1; }
+  100% { opacity: 0.6; }
+}
+
+.bottomNavItemActiveGlobal .bottomNavIconGlobal {
+  animation: pulseGlow 2s infinite;
+}
+
+/* Adaptations pour grands écrans */
+@media (min-width: 1024px) {
+  .bottomNavGlobal {
+    padding: 0.8rem 0;
+  }
+  
+  .bottomNavItemGlobal {
+    padding: 0.6rem 1.2rem;
+    min-width: 80px;
+  }
+  
+  .bottomNavIconGlobal {
+    font-size: 1.5rem;
+  }
+  
+  .bottomNavLabelGlobal {
+    font-size: 0.8rem;
+  }
+}

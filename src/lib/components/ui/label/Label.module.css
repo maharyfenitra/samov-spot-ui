@@ -1,0 +1,53 @@
+/* Label.module.css */
+.label {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  color: #e2e8f0;
+  font-size: 0.875rem;
+  font-weight: 500;
+  position: relative;
+}
+
+.required::after {
+  content: '*';
+  color: #ef4444;
+  margin-left: 0.25rem;
+}
+
+.withIcon {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.icon {
+  color: #60a5fa;
+}
+
+.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.counter {
+  margin-left: 0.5rem;
+  font-size: 0.75rem;
+  color: #94a3b8;
+}
+
+.counterError {
+  color: #ef4444;
+}
+
+/* Variantes de thème trading/crypto */
+.trading {
+  color: #3b82f6;
+}
+
+.crypto {
+  color: #f59e0b;
+}
+
+.ai {
+  color: #10b981;
+}

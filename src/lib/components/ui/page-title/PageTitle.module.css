@@ -1,0 +1,113 @@
+/* PageTitle.module.css */
+.pageTitleContainer {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  padding: 1rem 0;
+  position: relative;
+  flex-wrap: wrap;
+}
+
+.pageTitleBackButton {
+  background: rgba(59, 130, 246, 0.1);
+  border: 1px solid rgba(59, 130, 246, 0.3);
+  border-radius: 8px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #3b82f6;
+  flex-shrink: 0;
+}
+
+.pageTitleBackButton:hover {
+  background: rgba(59, 130, 246, 0.2);
+  transform: translateX(-3px);
+}
+
+.pageTitleContent {
+  flex: 1;
+  min-width: 0;
+}
+
+.pageTitleMain {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin: 0;
+  background: linear-gradient(to right, #3b82f6, #6366f1);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pageTitleSub {
+  color: #94a3b8;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pageTitleActions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+/* Variantes thématiques */
+.pageTitleTrading .pageTitleMain {
+  background: linear-gradient(to right, #3b82f6, #6366f1);
+}
+
+.pageTitleCrypto .pageTitleMain {
+  background: linear-gradient(to right, #f59e0b, #f97316);
+}
+
+.pageTitleAi .pageTitleMain {
+  background: linear-gradient(to right, #10b981, #14b8a6);
+}
+
+/* Effet de bordure */
+.pageTitleContainer::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(to right, 
+    rgba(59, 130, 246, 0.2), 
+    rgba(71, 85, 105, 0.5), 
+    rgba(59, 130, 246, 0.2));
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .pageTitleContainer {
+  
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .pageTitleMain {
+    font-size: 1rem;
+    white-space: normal;
+  }
+  
+  .pageTitleActions {
+    
+    font-size: 1rem;
+    justify-content: flex-end;
+  }
+}

@@ -1,0 +1,84 @@
+/* Table.module.css */
+.tableContainer {
+  width: 100%;
+  overflow-x: auto;
+  background: rgba(30, 41, 59, 0.5);
+  border-radius: 8px;
+  border: 1px solid rgba(71, 85, 105, 0.5);
+  backdrop-filter: blur(8px);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #e2e8f0;
+  margin-bottom: 90px;
+}
+
+.tableHeader {
+  background: rgba(15, 23, 42, 0.7);
+}
+
+.tableHeaderCell {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: #60a5fa;
+  border-bottom: 1px solid rgba(71, 85, 105, 0.5);
+}
+
+.tableRow {
+  transition: background-color 0.2s;
+}
+
+.tableRow:hover {
+  background: rgba(51, 65, 85, 0.3);
+}
+
+.tableCell {
+  padding: 1rem;
+  border-bottom: 1px solid rgba(71, 85, 105, 0.3);
+}
+
+/* Variantes de lignes */
+.rowTrading {
+  border-left: 3px solid #3b82f6;
+}
+
+.rowCrypto {
+  border-left: 3px solid #f59e0b;
+}
+
+.rowAi {
+  border-left: 3px solid #10b981;
+}
+
+/* États */
+.rowPositive {
+  color: #10b981;
+}
+
+.rowNegative {
+  color: #ef4444;
+}
+
+.rowHighlight {
+  background: rgba(59, 130, 246, 0.1) !important;
+}
+
+/* Effet de grille */
+.tableGrid {
+  background-image: 
+    linear-gradient(rgba(71, 85, 105, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(71, 85, 105, 0.1) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .tableHeaderCell,
+  .tableCell {
+    padding: 0.75rem 0.5rem;
+    font-size: 0.875rem;
+  }
+}

@@ -1,0 +1,166 @@
+/* Typography.module.css */
+/* Base typography */
+.text {
+  margin: 0;
+  color: #e2e8f0;
+  line-height: 1.5;
+}
+
+/* Heading styles */
+.h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+  background: linear-gradient(to right, #3b82f6, #6366f1);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 1.25rem;
+  color: #ffffff;
+}
+
+.h3 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+.h4 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.4;
+  margin-bottom: 0.75rem;
+  color: #e2e8f0;
+}
+
+.h5 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.5;
+  margin-bottom: 0.5rem;
+  color: #e2e8f0;
+}
+
+.h6 {
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+  margin-bottom: 0.5rem;
+  color: #e2e8f0;
+}
+
+/* Paragraph styles */
+.p {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  color: #94a3b8;
+}
+
+.pLarge {
+  font-size: 1.125rem;
+}
+
+.pSmall {
+  font-size: 0.875rem;
+}
+
+.pXSmall {
+  font-size: 0.75rem;
+}
+
+/* Special styles */
+.code {
+  font-family: monospace;
+  background: rgba(71, 85, 105, 0.5);
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  color: #f59e0b;
+}
+
+.label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #94a3b8;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+/* Variantes thématiques */
+.trading {
+  color: #3b82f6;
+}
+
+.crypto {
+  color: #f59e0b;
+}
+
+.ai {
+  color: #10b981;
+}
+
+.success {
+  color: #10b981;
+}
+
+.error {
+  color: #ef4444;
+}
+
+.warning {
+  color: #f59e0b;
+}
+
+/* Utilitaires */
+.textCenter {
+  text-align: center;
+}
+
+.textRight {
+  text-align: right;
+}
+
+.textUppercase {
+  text-transform: uppercase;
+}
+
+.textCapitalize {
+  text-transform: capitalize;
+}
+
+.textBold {
+  font-weight: 700;
+}
+
+.textMedium {
+  font-weight: 500;
+}
+
+.textLight {
+  font-weight: 300;
+}
+
+.noMargin {
+  margin-bottom: 0;
+}
+
+/* Mettez à jour les classes de taille dans Typography.module.css */
+.pLarge {
+  font-size: 1.125rem;
+}
+
+.pSmall {
+  font-size: 0.875rem;
+}
+
+.pXSmall {
+  font-size: 0.75rem;
+}

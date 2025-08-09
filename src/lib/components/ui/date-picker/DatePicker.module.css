@@ -1,0 +1,132 @@
+/* DatePicker.module.css */
+.datePickerContainer {
+  position: relative;
+  display: inline-block;
+  z-index: 1000; /* Niveau élevé constant */
+}
+
+.datePickerInput {
+  background: rgba(30, 41, 59, 0.7);
+  border: 1px solid rgba(71, 85, 105, 0.5);
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  color: #e2e8f0;
+  font-size: 0.9rem;
+  min-width: 200px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.datePickerInput:hover {
+  border-color: rgba(59, 130, 246, 0.5);
+}
+
+.datePickerInput:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.3);
+}
+
+.datePickerDropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 0.5rem;
+  background: rgba(15, 23, 42, 0.98);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(71, 85, 105, 0.7);
+  border-radius: 8px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  z-index: 1002; /* Plus élevé que l'input */
+  opacity: 0;
+  transform: translateY(10px);
+  visibility: hidden;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  width: 280px;
+  padding: 1rem;
+}
+
+.datePickerDropdown.open {
+  opacity: 1;
+  transform: translateY(0);
+  visibility: visible;
+}
+
+.datePickerHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.datePickerNavButton {
+  background: none;
+  border: none;
+  color: #e2e8f0;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.datePickerNavButton:hover {
+  background: rgba(59, 130, 246, 0.1);
+}
+
+.datePickerMonthYear {
+  font-weight: 500;
+  color: #e2e8f0;
+}
+
+.datePickerDaysGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.datePickerDayHeader {
+  color: #94a3b8;
+  font-size: 0.8rem;
+  text-align: center;
+  padding: 0.5rem 0;
+}
+
+.datePickerDay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 32px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: #e2e8f0;
+}
+
+.datePickerDay:hover {
+  background: rgba(59, 130, 246, 0.2);
+}
+
+.datePickerDay.selected {
+  background: #3b82f6;
+  color: white;
+  font-weight: 500;
+}
+
+.datePickerDay.disabled {
+  color: #64748b;
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+/* Variantes thématiques */
+.datePickerTrading .datePickerDay.selected {
+  background: linear-gradient(to right, #3b82f6, #6366f1);
+}
+
+.datePickerCrypto .datePickerDay.selected {
+  background: linear-gradient(to right, #f59e0b, #f97316);
+}
+
+.datePickerAi .datePickerDay.selected {
+  background: linear-gradient(to right, #10b981, #14b8a6);
+}

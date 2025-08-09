@@ -1,0 +1,38 @@
+.separator {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin: 1.5rem 0;
+}
+
+.line {
+  flex-grow: 1;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--color-accent) 50%,
+    transparent 100%
+  );
+  opacity: 0.6;
+}
+
+.label {
+  font-family: 'Courier New', monospace;
+  font-size: 0.7rem;
+  font-weight: bold;
+  color: var(--color-accent);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0 0.8rem;
+  text-shadow: 0 0 8px rgba(100, 200, 255, 0.4);
+}
+
+/* Style dynamique basé sur les props */
+.aiTheme {
+  --color-accent: #3aa0f3;
+}
+
+.cryptoTheme {
+  --color-accent: #6ee7b7;
+}

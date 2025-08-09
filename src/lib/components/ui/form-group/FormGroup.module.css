@@ -1,0 +1,54 @@
+/* FormGroup.module.css */
+.formGroup {
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+.formGroupInline {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.formGroupLabel {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #e2e8f0;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.formGroupLabelInline {
+  margin-bottom: 0;
+  min-width: 120px;
+}
+
+.formGroupRequired::after {
+  content: '*';
+  color: #ef4444;
+  margin-left: 0.25rem;
+}
+
+.formGroupError {
+  margin-top: 0.5rem;
+  color: #ef4444;
+  font-size: 0.75rem;
+}
+
+/* Variantes thématiques */
+.formGroupTrading .formGroupLabel {
+  color: #3b82f6;
+}
+
+.formGroupCrypto .formGroupLabel {
+  color: #f59e0b;
+}
+
+.formGroupAi .formGroupLabel {
+  color: #10b981;
+}
+
+.formGroupDisabled {
+  opacity: 0.6;
+  pointer-events: none;
+}
